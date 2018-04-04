@@ -62,7 +62,7 @@ genesis: {
 }
 ```
 
-6. Run `$ docker compose build` and `$ docker compose up` to build and launch the bootstrap and miner nodes.
+6. Run `$ docker-compose build` and `$ docker-compose up` to build and launch the bootstrap and miner nodes.
 
 7. Verify both nodes (bootstrap & miner) are on the correct network by running the following commands:
 
